@@ -1,18 +1,24 @@
 # Build to Understand
 
-> Build to Understand is Alex Shlykov's personal project — a collection of interactive browser games designed to teach complex ideas through play. Some games help you understand concepts from philosophy, history, and neuroscience; others create immersive emotional experiences.
+> Build to Understand is Alex Shlykov's collection of interactive projects, from educational experiences to narrative games.
 
-## Games to Learn From
+## Interactive Experiences
 
 - [The Choice](https://thechoice.quest/): An interactive journey through the foundations of moral philosophy
 - [Granny's Story](https://buildtounderstand.dev/grannysstory/): An interactive story that gives historical archives a voice.
-- [The Evolution of Civilizations](https://buildtounderstand.dev/theworld/): Trace the forces that shaped the rise and fall of civilizations
-- [How the Brain Shapes Behavior](https://buildtounderstand.dev/thebrain/): Discover which brain systems drive your everyday decisions
+- [Evolution of Civilization](https://buildtounderstand.dev/theworld/): Trace the forces that shaped the rise and fall of civilizations
 
-## Games to Feel
+## Games
 
+- [Far Space](https://buildtounderstand.itch.io/far-space): A short sci-fi story about your first assignment on a distant, snow-covered planet, far from home and everything familiar.
 - [Before Winter Comes](https://buildtounderstand.dev/thevillage/): A browser village survival strategy.
 - [Reasonable Doubt](https://buildtounderstand.dev/reasonabledoubt/): A choice game that lets you feel the weight of predictive justice and uncertain decisions.
+- [Sabbatical](https://buildtounderstand.dev/sabbatical/): A detective narrative game on an island.
+
+## Experiments
+
+- [Troitsk 3D Map](https://buildtounderstand.dev/troitsk3dhistory/): An open-source 3D map of my hometown.
+- [How the Brain Shapes Behaviour](https://buildtounderstand.dev/thebrain/): Discover which brain systems drive your everyday decisions
 
 ## Links
 
