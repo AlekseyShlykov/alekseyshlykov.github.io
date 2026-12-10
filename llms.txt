@@ -11,13 +11,13 @@
 ## Games
 
 - [Far Space](https://buildtounderstand.itch.io/far-space): A short sci-fi story about your first assignment on a distant, snow-covered planet, far from home and everything familiar.
-- [Before Winter Comes](https://buildtounderstand.dev/thevillage/): A browser village survival strategy.
-- [Sabbatical](https://buildtounderstand.dev/sabbatical/): A detective narrative game on an island.
+- [Before Winter Comes](https://buildtounderstand.dev/thevillage/): A village survival strategy game.
+- [Sabbatical](https://buildtounderstand.dev/sabbatical/): A narrative detective game set on an island.
 
 ## Experiments
 
 - [Troitsk 3D Map](https://buildtounderstand.dev/troitsk3dhistory/): An open-source 3D map of my hometown.
-- [Reasonable Doubt](https://buildtounderstand.dev/reasonabledoubt/): A choice game that lets you feel the weight of predictive justice and uncertain decisions.
+- [Reasonable Doubt](https://buildtounderstand.dev/reasonabledoubt/): A choice-based game that explores predictive justice and the weight of making decisions under uncertainty.
 - [How the Brain Shapes Behaviour](https://buildtounderstand.dev/thebrain/): Discover which brain systems drive your everyday decisions
 
 ## Links
