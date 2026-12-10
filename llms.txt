@@ -5,6 +5,7 @@
 ## Games to Learn From
 
 - [The Choice](https://thechoice.quest/): An interactive journey through the foundations of moral philosophy
+- [Granny's Story](https://buildtounderstand.dev/grannysstory/): An interactive story that gives historical archives a voice.
 - [The Evolution of Civilizations](https://buildtounderstand.dev/theworld/): Trace the forces that shaped the rise and fall of civilizations
 - [How the Brain Shapes Behavior](https://buildtounderstand.dev/thebrain/): Discover which brain systems drive your everyday decisions
 
@@ -12,7 +13,6 @@
 
 - [Before Winter Comes](https://buildtounderstand.dev/thevillage/): A browser village survival strategy.
 - [Reasonable Doubt](https://buildtounderstand.dev/reasonabledoubt/): A choice game that lets you feel the weight of predictive justice and uncertain decisions.
-- [Granny's Story](https://buildtounderstand.dev/grannysstory/): Phone your grandmother and listen to her whole life, from her birth in 1900–1940 up to 2020, set against real history from archival sources.
 
 ## Links
 
